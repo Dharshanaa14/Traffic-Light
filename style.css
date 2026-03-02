@@ -1,0 +1,63 @@
+.Light-button{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap : 20px;
+    padding-top: 15px;
+}
+.traffic-button{
+    display: flex;
+    height: 50px;
+    width: 100px;
+    justify-content:space-around;
+    border-width: 1px;
+    border-right: solid;
+}
+.traffic-light{
+    width: 100px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.light{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+}
+.red{
+    background-color: red;
+}
+.yellow{
+    background: yellow;
+}
+.green{
+    background: green;
+}
+.card{
+    display:flex;
+    align-items: flex-start;
+    gap:10px;
+    justify-content:center;
+}
+.light{
+    width:70%;
+    height:70px;
+    border-radius:50%;
+    transition:0.3s;
+}
+.red.active{
+    background:red;
+    box-shadow:0 0 10px red, 0 0 10px red;
+}
+.yellow.active{
+    background:yellow;
+    box-shadow:0 0 10px yellow, 0 0 10px yellow;
+}
+.green.active{
+    background:lime;
+    box-shadow:0 0 10px lime, 0 0 10px lime;
+}
